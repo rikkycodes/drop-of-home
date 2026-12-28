@@ -1,0 +1,71 @@
+name: Test and publish
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  test:
+    env:
+      MLFLOW_DISABLE_TELEMETRY: "true"
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: DOH_LITE=1 bash start.sh --fresh
+      - run: |
+          pip install coverage pip-audit -r requirements.txt httpx==0.28.1 playwright==1.62.0
+          playwright install --with-deps chromium
+          set -a
+          source .env
+          set +a
+          export DATABASE_URL="postgresql://postgres:$DB_PASS@127.0.0.1:5437/drop"
+          export REDIS_URL=redis://127.0.0.1:6387
+          pip-audit --no-deps --disable-pip -r requirements.txt
+          coverage run --source=api -m unittest discover -v
+          coverage report --fail-under=85
+          python tests/browser.py
+          python -m api.rag.evaluate
+          python -m ml.challenge
+          docker compose exec -T db bash < scripts/restore-check.sh
+          python scripts/load_local.py
+          python scripts/public.py
+          python -m http.server 17700 --directory dist &
+          server=$!
+          trap 'kill "$server"' EXIT
+          python tests/public.py
+          python -m tests.parity
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm ci --prefix cloud && npm audit --prefix cloud --audit-level=high && python cloud/build.py
+      - run: bash scripts/browser-check.sh
+      - if: always()
+        run: docker compose down
+      - uses: actions/upload-artifact@v4
+        with:
+          name: public-demo
+          path: connected
+          retention-days: 3
+  deploy:
+    needs: test
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main' && vars.PUBLISH_DEMO == 'yes'
+    runs-on: ubuntu-latest
+    environment: production
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: public-demo
+          path: connected
+      - name: Deploy only the browser bundle
+        env:
+          NETLIFY_AUTH_TOKEN: ${{ secrets.NETLIFY_AUTH_TOKEN }}
+          NETLIFY_SITE_ID: ${{ secrets.NETLIFY_SITE_ID }}
+        run: |
+          set -eu
+          test -n "$NETLIFY_AUTH_TOKEN" && test -n "$NETLIFY_SITE_ID" || exit 1
+          cd connected
+          zip -qr ../public.zip .
+          curl -fsS -X POST -H "Authorization: Bearer $NETLIFY_AUTH_TOKEN" -H "Content-Type: application/zip" --data-binary @../public.zip "https://api.netlify.com/api/v1/sites/$NETLIFY_SITE_ID/deploys" > ../result.json
+          jq -r '.deploy_ssl_url' ../result.json

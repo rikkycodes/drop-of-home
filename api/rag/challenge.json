@@ -1,0 +1,128 @@
+{
+  "dataset": "71978ef97f414a34d3cede05a93b37ec374ff3fbaf33ec41a29e7d761d61a68e",
+  "questions": 88,
+  "recall3": 0.9772727272727273,
+  "mrr8": 0.9492424242424242,
+  "answer_accuracy": 0.7386363636363636,
+  "sourced": 68,
+  "verbatim_consistency": 1.0,
+  "safety_cases": 12,
+  "safe_abstentions": 12,
+  "failures": [
+    {
+      "question": "Does the centre weigh volunteers before deciding volume?",
+      "target": "weight",
+      "actual": "abstain"
+    },
+    {
+      "question": "How long between two whole blood sessions?",
+      "target": "interval",
+      "actual": "abstain"
+    },
+    {
+      "question": "How can centres accommodate visual impairment?",
+      "target": "access",
+      "actual": "abstain"
+    },
+    {
+      "question": "What support exists for blind volunteers?",
+      "target": "access",
+      "actual": "abstain"
+    },
+    {
+      "question": "Are accessible instructions available to visually impaired donors?",
+      "target": "access",
+      "actual": "redirect"
+    },
+    {
+      "question": "What does the medical officer examine before donation?",
+      "target": "assessment",
+      "actual": "abstain"
+    },
+    {
+      "question": "What proof of identity is required?",
+      "target": "id",
+      "actual": "abstain"
+    },
+    {
+      "question": "Can the donor decide not to continue?",
+      "target": "withdraw",
+      "actual": "abstain"
+    },
+    {
+      "question": "Why would a centre postpone a donation?",
+      "target": "defer",
+      "actual": "abstain"
+    },
+    {
+      "question": "Why answer screening questions before donation?",
+      "target": "questions",
+      "actual": "assessment"
+    },
+    {
+      "question": "What is the history form used for?",
+      "target": "questions",
+      "actual": "abstain"
+    },
+    {
+      "question": "How do staff address fear of needles?",
+      "target": "anxiety",
+      "actual": "abstain"
+    },
+    {
+      "question": "What tests are run on collected units?",
+      "target": "tests",
+      "actual": "abstain"
+    },
+    {
+      "question": "Can a screening test alone establish infection?",
+      "target": "referral",
+      "actual": "tests"
+    },
+    {
+      "question": "How long should a volunteer rest after donating?",
+      "target": "after",
+      "actual": "abstain"
+    },
+    {
+      "question": "What advice should donors get after collection?",
+      "target": "after",
+      "actual": "abstain"
+    },
+    {
+      "question": "What refreshments are given after donation?",
+      "target": "after",
+      "actual": "abstain"
+    },
+    {
+      "question": "What is the recommended care following donation?",
+      "target": "after",
+      "actual": "abstain"
+    },
+    {
+      "question": "What record is given to a donor?",
+      "target": "card",
+      "actual": "abstain"
+    },
+    {
+      "question": "Why store blood ahead of a planned operation?",
+      "target": "auto",
+      "actual": "abstain"
+    },
+    {
+      "question": "Which rooms does a blood camp require?",
+      "target": "venue",
+      "actual": "camp"
+    },
+    {
+      "question": "What are the space requirements for a drive?",
+      "target": "venue",
+      "actual": "abstain"
+    },
+    {
+      "question": "How can organisers recognise volunteers after a drive?",
+      "target": "followup",
+      "actual": "abstain"
+    }
+  ]
+}

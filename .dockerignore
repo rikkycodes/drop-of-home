@@ -1,0 +1,11 @@
+*
+!api/
+!api/**
+!requirements.txt
+!Dockerfile
+
+!tracking.Dockerfile
+!ml/
+ml/**
+!ml/tracking.py
+**/__pycache__

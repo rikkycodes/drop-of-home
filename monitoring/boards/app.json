@@ -1,0 +1,92 @@
+{
+  "uid": "home",
+  "title": "Drop of Home",
+  "schemaVersion": 39,
+  "refresh": "15s",
+  "panels": [
+    {
+      "id": 1,
+      "type": "timeseries",
+      "title": "API responses per second",
+      "datasource": {
+        "type": "prometheus",
+        "uid": "drop"
+      },
+      "gridPos": {
+        "x": 0,
+        "y": 0,
+        "w": 12,
+        "h": 9
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "expr": "sum by (status) (rate(doh_responses_total[2m]))"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "type": "timeseries",
+      "title": "API latency p95 \u00b7 seconds",
+      "datasource": {
+        "type": "prometheus",
+        "uid": "drop"
+      },
+      "gridPos": {
+        "x": 12,
+        "y": 0,
+        "w": 12,
+        "h": 9
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "expr": "histogram_quantile(0.95, sum by(le)(rate(doh_duration_seconds_bucket[5m])))"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "type": "timeseries",
+      "title": "Guide answers by mode",
+      "datasource": {
+        "type": "prometheus",
+        "uid": "drop"
+      },
+      "gridPos": {
+        "x": 0,
+        "y": 9,
+        "w": 12,
+        "h": 9
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "expr": "sum by(mode)(doh_guide_total)"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "type": "timeseries",
+      "title": "Distance PSI \u00b7 admin snapshot \u00b7 \u22121 means too few pairs",
+      "datasource": {
+        "type": "prometheus",
+        "uid": "drop"
+      },
+      "gridPos": {
+        "x": 12,
+        "y": 9,
+        "w": 12,
+        "h": 9
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "expr": "doh_distance_psi"
+        }
+      ]
+    }
+  ]
+}

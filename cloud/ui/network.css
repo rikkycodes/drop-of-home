@@ -1,0 +1,406 @@
+.flow,
+.filters,
+.search .component {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.flow a,
+.tel,
+.cap,
+.checked b,
+.school .text,
+.activity b {
+  color: var(--red);
+  font-weight: 800;
+}
+.cap,
+.checked {
+  font-size: 13px;
+}
+.atlas {
+  color: white;
+  padding: clamp(20px, 4vw, 50px);
+  border-radius: 22px;
+  background:
+    radial-gradient(ellipse at 100% 110%, #2f6867, transparent 65%), #13243b;
+}
+.atlas strong {
+  letter-spacing: 0.12em;
+  font-size: 13px;
+  color: #98e4d3;
+}
+.atlas h1 {
+  font-size: clamp(32px, 4vw, 54px);
+  color: white;
+}
+.atlas p {
+  max-width: 660px;
+  color: #e3ecf9;
+  margin-bottom: 26px;
+}
+.atlas a {
+  color: white;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.atlas .primary {
+  background: white;
+  color: #0e3147;
+  border-radius: 10px;
+  padding: 12px 16px;
+  text-decoration: none;
+}
+.filters label {
+  flex: 1;
+  min-width: 175px;
+}
+.filters input,
+.filters select {
+  width: 100%;
+}
+.tel {
+  font-size: 21px;
+}
+.flow button,
+.drive button {
+  padding: 9px 13px;
+}
+.selected {
+  outline: 2px solid var(--red);
+}
+.journey,
+.school,
+.bottom > .wrap {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+.journey {
+  margin: 40px 0 22px;
+}
+.journey h3 {
+  margin: 6px 0;
+}
+.activity,
+.split {
+  background: #e4f6f1;
+  border-radius: 16px;
+  padding: 18px 24px;
+  color: #114d42;
+}
+.activity b {
+  color: #114d42;
+}
+.school {
+  margin: 28px 0;
+  align-items: center;
+  grid-template-columns: 1.5fr 1fr;
+}
+.school h2,
+.help h2 {
+  margin: 10px 0;
+}
+.school p,
+.help p,
+.staff h3,
+.toolkit,
+.flow,
+.capacity {
+  margin: 15px 0;
+}
+summary {
+  cursor: pointer;
+  font-weight: 750;
+}
+.help details,
+.staff details,
+.drive details {
+  border-top: 1px solid var(--line);
+  padding: 16px 0;
+}
+.bottom {
+  border-top: 1px solid var(--line);
+  margin-top: 58px;
+  padding: 38px 0 12px;
+}
+.bottom > .wrap {
+  grid-template-columns: 1.4fr 1fr 1fr 1fr;
+}
+.bottom a {
+  display: block;
+  font-size: 14px;
+  margin: 0 0 11px;
+  font-weight: 650;
+}
+.bottom a:hover,
+.flow a:hover {
+  text-decoration: underline;
+}
+.bottom button {
+  font-size: 14px;
+  margin-bottom: 12px;
+}
+.checked {
+  margin: -6px 0 14px;
+}
+.component select {
+  width: auto;
+  min-width: 115px;
+  max-width: 100%;
+  padding: 6px 10px;
+  height: 39px;
+}
+.search .component {
+  width: auto;
+  flex: 0 1 auto;
+  margin: 0;
+  font-size: 13px;
+  gap: 8px;
+}
+header nav {
+  gap: 20px;
+}
+header nav a {
+  white-space: nowrap;
+}
+.drive progress {
+  width: 100%;
+  accent-color: #197b65;
+  height: 7px;
+}
+.drive details {
+  padding-bottom: 0;
+}
+.drive p {
+  margin: 7px 0;
+}
+.ticket {
+  border: 2px dashed #dd5369;
+  padding: 20px;
+  text-align: center;
+}
+.ticket h2 {
+  margin: 12px;
+}
+#code svg {
+  max-width: 155px;
+}
+[data-theme="dark"] :is(.flow a, .tel, .cap, .checked b) {
+  color: #ff94a6;
+}
+[data-theme="dark"] .atlas a {
+  color: white;
+}
+[data-theme="dark"] .atlas .primary {
+  color: #13243b;
+}
+[data-theme="dark"] :is(.split, .activity) {
+  background: #143b33;
+  color: white;
+}
+[data-theme="dark"] .activity b {
+  color: #bbefdb;
+}
+.lite .story {
+  display: block;
+}
+.lite .hero > div {
+  width: 100%;
+}
+.lite .hero {
+  padding-top: 12px;
+  padding-bottom: 48px;
+}
+.lite .hero h1 {
+  font-size: 32px;
+}
+@media (max-width: 1200px) {
+  header .wrap.row {
+    flex-wrap: wrap;
+  }
+  header nav {
+    order: 3;
+    width: 100%;
+    justify-content: space-between;
+    overflow: auto;
+  }
+  header nav a {
+    padding: 8px 0;
+  }
+}
+@media (max-width: 800px) {
+  .journey,
+  .school {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+  .bottom > .wrap {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .filters label {
+    min-width: 100%;
+  }
+  .search .geobar {
+    flex-direction: row;
+    align-items: center;
+    gap: 9px;
+  }
+  .search .component {
+    font-size: 12px;
+  }
+  .component select {
+    font-size: 13px;
+    min-width: 95px;
+    height: 34px;
+  }
+  .search .geobar button.text {
+    font-size: 12px;
+  }
+  .search .radii {
+    margin: 2px 0;
+    justify-content: space-between;
+    width: 100%;
+  }
+  .quick {
+    margin: 12px 0;
+  }
+  .school p {
+    font-size: 14px;
+  }
+  .drives .drive .row {
+    gap: 6px;
+  }
+  .toolkit button {
+    font-size: 13px;
+  }
+  .geobar #gps-note:empty {
+    display: none;
+  }
+}
+@media (max-width: 510px) {
+  header nav {
+    display: grid !important;
+    grid-template-columns: repeat(6, auto);
+    gap: 6px !important;
+  }
+  header nav a {
+    font-size: 11px !important;
+  }
+  .search .geobar .component {
+    flex: 1 1 auto;
+  }
+  .search .geobar button.text svg {
+    display: none;
+  }
+  .quick a,
+  .quick button.text {
+    font-size: 12px;
+  }
+  .checked {
+    margin: 5px 0;
+  }
+  .heading select {
+    max-width: 100%;
+  }
+}
+@media (max-width: 370px) {
+  header nav {
+    grid-template-columns: repeat(3, 1fr);
+    text-align: center;
+  }
+  header nav a {
+    padding: 4px !important;
+  }
+  .bottom > .wrap {
+    grid-template-columns: 1fr;
+  }
+}
+@media print {
+  body > *:not(dialog),
+  dialog button,
+  dialog .row {
+    display: none !important;
+  }
+  dialog {
+    position: static;
+    border: none;
+    max-height: none;
+  }
+  dialog::backdrop {
+    background: white;
+  }
+}
+.filters {
+  margin: 20px auto;
+}
+.matrix {
+  margin: 16px 0;
+}
+.tableScroll {
+  overflow: auto;
+}
+.matrix table {
+  width: 100%;
+  min-width: 530px;
+  font-size: 14px;
+  border-collapse: collapse;
+}
+.matrix th,
+.matrix td {
+  padding: 10px;
+  text-align: center;
+  border-bottom: 1px solid var(--line);
+}
+.matrix th:first-child {
+  text-align: left;
+}
+#listing button.red {
+  align-self: center;
+}
+@media (max-width: 700px) {
+  .search .geobar {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+  .search .geobar .component,
+  .search .geobar .radii,
+  .search .geobar #gps-note {
+    grid-column: 1/-1;
+  }
+  .search .geobar .component select {
+    flex: 1;
+  }
+  .search button[type="submit"] {
+    order: 9;
+  }
+  .search .geobar button.text {
+    width: auto;
+    justify-content: center;
+  }
+  .search .geobar {
+    gap: 5px;
+  }
+  .search {
+    gap: 9px;
+  }
+  .quick {
+    margin-top: 10px;
+  }
+}
+.stale {
+  opacity: 0.48;
+}
+#updateSearch {
+  color: var(--red);
+  font-weight: 800;
+  text-align: center;
+  margin-top: 18px;
+}
+#city:focus-visible,
+button:focus-visible,
+a:focus-visible {
+  outline: 3px solid #478ccd;
+  outline-offset: 3px;
+}

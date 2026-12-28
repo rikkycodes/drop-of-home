@@ -1,0 +1,1 @@
+export const url='https://opzglwmmyieipjzkninc.supabase.co',key='sb_publishable_QYfLoSRlGeYjRwG8Ko-aSg__KlhvtDR',gateway='eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im9wemdsd21teWllaXBqemtuaW5jIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTgyNjY4ODcsImV4cCI6MjExMzg0Mjg4N30.8hkstA6kgztoy-VYXga9wkZXSWW5jZVTm10bwLxCCuI';

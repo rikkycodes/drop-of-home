@@ -1,0 +1,8 @@
+{
+  "questions": 22,
+  "recall_at_3": 1.0,
+  "mrr_at_8": 0.9772727272727273,
+  "answer_match": 1.0,
+  "citation_text_consistency": 1.0,
+  "answered": 22
+}

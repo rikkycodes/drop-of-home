@@ -1,0 +1,31 @@
+begin;
+do $$
+declare p uuid:=gen_random_uuid();s uuid:=gen_random_uuid();i bigint;rid bigint;n int; blocked boolean:=false;
+begin
+insert into auth.users(id,email,raw_app_meta_data) select u,'qa_'||substr(u::text,1,8)||'@example.com','{"drop_role":"patient"}'::jsonb from unnest(array[p,s])u;
+perform set_config('request.jwt.claim.sub',s::text,true);
+perform public.doh_community('apply','{"bank":12}');
+begin perform public.doh_community('add','{"component":2,"group":2,"units":5}');exception when raise_exception then blocked:=true;end;
+if not blocked then raise exception 'unauthorised staff'; end if;
+update doh.staff set approved=true where uid=s;
+perform public.doh_community('add','{"component":2,"group":2,"units":5}');
+select units into n from doh.products where component=2 and slot=98;
+perform public.doh_community('publish',jsonb_build_object('starts',now()+interval '3 days','capacity',1));
+select id into strict i from doh.drives where bank=12 and starts=now()+interval '3 days';
+perform public.doh_community('join',jsonb_build_object('id',i));
+perform set_config('request.jwt.claim.sub',p::text,true);
+blocked:=false;
+begin perform public.doh_community('join',jsonb_build_object('id',i));exception when raise_exception then blocked:=true;end;
+if not blocked then raise exception 'camp overbook';end if;
+perform public.doh_action('requests','{"bank":12,"area":12,"group":2,"component":2,"radius":25,"units":3}');
+select id into strict rid from doh.orders where owner=p;
+if (select units from doh.products where component=2 and slot=98)<>n-3 then raise exception 'component hold';end if;
+perform set_config('request.jwt.claim.sub',s::text,true);
+perform public.doh_community('decline',jsonb_build_object('id',rid));
+if (select units from doh.products where component=2 and slot=98)<>n then raise exception 'release failed';end if;
+perform public.doh_community('leave',jsonb_build_object('id',i));
+perform public.doh_community('cancelDrive',jsonb_build_object('id',i));
+if jsonb_array_length(public.doh_network(12,25)->'products')<>720 then raise exception 'missing slots';end if;
+end $$;
+select 'staff, capacity and stock checks passed' as result;
+rollback;

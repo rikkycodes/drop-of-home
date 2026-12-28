@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 340" preserveAspectRatio="none">
+<defs>
+<pattern id="blocks" width="66" height="55" patternUnits="userSpaceOnUse" patternTransform="rotate(-19)">
+<rect width="66" height="55" fill="#f0efeb"/><path d="M0 0H66V55H0ZM0 27H66M19 0V55M44 27V55" stroke="#fff" stroke-width="2" fill="none"/></pattern>
+<pattern id="lanes" width="40" height="30" patternUnits="userSpaceOnUse" patternTransform="rotate(22)"><rect width="40" height="30" fill="#efeee9"/><path d="M0 0H40V30H0ZM20 0V30" fill="none" stroke="#fff" stroke-width="2"/></pattern></defs>
+<rect width="500" height="340" fill="url(#blocks)"/>
+<path d="M170 0L260 123 215 222 324 340H0V0Z" fill="url(#lanes)"/>
+<path d="M25 240l85 25-6 42-80-20zM346 263l30-45 85-10 29 40-35 18-30 60-45-37zM240 38l-24 55-31-15 16-58zM431 12l44 20-12 28-54-22zM186 202l-29 43-18-13 16-39z" fill="#cfe6cf"/>
+<path d="M130-10C77 75 195 118 119 186S114 300 27 355" stroke="#aad8ee" stroke-width="26" fill="none"/>
+<path d="M-10 90L220 204 340 147 518 114M0 166L179 125 265 130 370 65 510 4M199 350L231 260 260 129 171 0M513 266L445 177 382 106 300-5M20 350L70 250 24 181 47-10M-1 300L218 241 352 230 401 340M140 350L260 307 386 180 366 115 430 60" stroke="#fff" stroke-width="6" fill="none"/>
+<path d="M0 120L140 166 235 110 300 113 500 41M310 340L278 252 320 139 236 0M0 220L162 232 259 227 400 189 500 183" stroke="#f9db9e" stroke-width="4" fill="none"/>
+</svg>

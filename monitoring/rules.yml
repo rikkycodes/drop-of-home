@@ -1,0 +1,12 @@
+groups:
+  - name: coordination
+    rules:
+      - alert: DropWorkerStalled
+        expr: time() - doh_worker_last_success_seconds > 90 or up{job="drop"} == 0
+        for: 1m
+        annotations:
+          summary: "Check API, database and cache before trusting the demo inbox."
+      - alert: DropServerErrors
+        expr: sum(increase(doh_responses_total{status="5xx"}[5m])) >= 5
+        annotations:
+          summary: "Inspect redacted API logs and the most recent release."

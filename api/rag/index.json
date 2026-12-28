@@ -1,0 +1,332 @@
+[
+  {
+    "id": "age",
+    "title": "Age limits for whole blood donation",
+    "answer": "Whole blood donors must be 18 or older, up to 60 for first-timers and 65 for repeat donors.",
+    "tags": "age old oldest youngest minimum maximum years 18 60 65",
+    "page": 7,
+    "source": "NBTC · Donor selection and deferral guidelines, 2025",
+    "url": "/references.html#page=7"
+  },
+  {
+    "id": "weight",
+    "title": "Weight and whole blood collection volume",
+    "answer": "For whole blood, the guideline lists 45 kg for 350 mL and above 55 kg for 450 mL.",
+    "tags": "weight kg weigh heavy volume millilitres ml",
+    "page": 7,
+    "source": "NBTC · Donor selection and deferral guidelines, 2025",
+    "url": "/references.html#page=7"
+  },
+  {
+    "id": "interval",
+    "title": "Time between whole blood donations",
+    "answer": "Whole blood intervals are 90 days for male donors and 120 days for female donors.",
+    "tags": "interval spacing wait gap frequency often days months again repeat",
+    "page": 7,
+    "source": "NBTC · Donor selection and deferral guidelines, 2025",
+    "url": "/references.html#page=7"
+  },
+  {
+    "id": "access",
+    "title": "Communication and accessibility",
+    "answer": "Private, clear communication must enable understanding and consent, including for donors with visual difficulties.",
+    "tags": "disability accessibility sight vision blind visual communication",
+    "page": 7,
+    "source": "NBTC · Donor selection and deferral guidelines, 2025",
+    "url": "/references.html#page=7"
+  },
+  {
+    "id": "assessment",
+    "title": "Health checks before donation",
+    "answer": "A medical officer checks health history, performs a brief examination and assesses haemoglobin.",
+    "tags": "haemoglobin hemoglobin physical assessment examination health checks screening Hb",
+    "page": 5,
+    "source": "NBTC · Donor selection and deferral guidelines, 2025",
+    "url": "/references.html#page=5"
+  },
+  {
+    "id": "id",
+    "title": "Photo identification",
+    "answer": "Centres may request photo ID. The guidance says it should not be compulsory.",
+    "tags": "identity id identification photo documents aadhaar",
+    "page": 5,
+    "source": "NBTC · Donor selection and deferral guidelines, 2025",
+    "url": "/references.html#page=5"
+  },
+  {
+    "id": "withdraw",
+    "title": "Consent and withdrawing from donation",
+    "answer": "Donors can withdraw or self-defer. Discuss any concerns with the donation team.",
+    "tags": "withdraw stop choice change mind opt self-defer",
+    "page": 5,
+    "source": "NBTC · Donor selection and deferral guidelines, 2025",
+    "url": "/references.html#page=5"
+  },
+  {
+    "id": "defer",
+    "title": "Temporary and permanent donor deferral",
+    "answer": "Staff should explain why donation is postponed or ruled out and whether the deferral is permanent.",
+    "tags": "deferral deferred defer temporary permanent rejection",
+    "page": 5,
+    "source": "NBTC · Donor selection and deferral guidelines, 2025",
+    "url": "/references.html#page=5"
+  },
+  {
+    "id": "questions",
+    "title": "Purpose of the donor questionnaire",
+    "answer": "Donors should understand the questions. Their signature confirms accurate answers and supports informed consent.",
+    "tags": "questionnaire form signature questions sign",
+    "page": 32,
+    "source": "NBTC · Donor selection and deferral guidelines, 2025",
+    "url": "/references.html#page=32"
+  },
+  {
+    "id": "anxiety",
+    "title": "Support for nervous donors",
+    "answer": "Staff should help donors feel comfortable and address anxiety about fainting.",
+    "tags": "anxiety nervous scared fear anxious comfort afraid",
+    "page": 6,
+    "source": "NBTC · Donor selection and deferral guidelines, 2025",
+    "url": "/references.html#page=6"
+  },
+  {
+    "id": "tests",
+    "title": "Infection screening of donated blood",
+    "answer": "Screening includes HIV, hepatitis B and C, syphilis and malaria.",
+    "tags": "infection infections tests tested testing screened hepatitis HIV malaria syphilis",
+    "page": 6,
+    "source": "NBTC · Donor selection and deferral guidelines, 2025",
+    "url": "/references.html#page=6"
+  },
+  {
+    "id": "referral",
+    "title": "Screening results and referral",
+    "answer": "A reactive screen can be falsely positive. A referral helps confirm the result.",
+    "tags": "reactive positive diagnosis diagnostic confirm confirmation referral abnormal",
+    "page": 24,
+    "source": "NBTC · Donor selection and deferral guidelines, 2025",
+    "url": "/references.html#page=24"
+  },
+  {
+    "id": "plasma",
+    "title": "Plasma and medicines",
+    "answer": "Recovered plasma can be separated into ingredients for medicines.",
+    "tags": "plasma medicines medication fractionation",
+    "page": 6,
+    "source": "NBTC · Donor selection and deferral guidelines, 2025",
+    "url": "/references.html#page=6"
+  },
+  {
+    "id": "after",
+    "title": "Aftercare following donation",
+    "answer": "Drink fluids, avoid heavy work and avoid driving or smoking immediately afterwards.",
+    "tags": "aftercare afterwards drink water fluids heavy work driving smoking exercise",
+    "page": 6,
+    "source": "NBTC · Donor selection and deferral guidelines, 2025",
+    "url": "/references.html#page=6"
+  },
+  {
+    "id": "card",
+    "title": "Recognition after donation",
+    "answer": "Centres may offer a donor card, certificate or small keepsake.",
+    "tags": "certificate certificates card memento recognition",
+    "page": 6,
+    "source": "NBTC · Donor selection and deferral guidelines, 2025",
+    "url": "/references.html#page=6"
+  },
+  {
+    "id": "voluntary",
+    "title": "Voluntary unpaid donation",
+    "answer": "A voluntary donor chooses freely to give blood or components without receiving money or a reward that substitutes for payment.",
+    "tags": "voluntary unpaid payment money paid remuneration non-remunerated",
+    "page": 13,
+    "source": "NACO · Voluntary blood donation programme, 2007",
+    "url": "https://naco.mohfw.gov.in/files/29%2C%20voluntary%20blood%20donation.pdf#page=13",
+    "translations": {
+      "hi": [
+        "स्वैच्छिक रक्तदान क्या है?",
+        "दाता अपनी इच्छा से बिना पैसे या उसके बदले किसी इनाम के रक्त या रक्त घटक देता है।"
+      ],
+      "bn": [
+        "স্বেচ্ছায় রক্তদান কী?",
+        "দাতা নিজের ইচ্ছায় টাকা বা তার বিকল্প পুরস্কার ছাড়াই রক্ত বা রক্তের উপাদান দেন।"
+      ]
+    }
+  },
+  {
+    "id": "replacement",
+    "title": "Family or replacement donation",
+    "answer": "A replacement donor gives blood in connection with a relative’s or community member’s need. The term describes why they donate.",
+    "tags": "replacement family relative relatives",
+    "page": 15,
+    "source": "NACO · Voluntary blood donation programme, 2007",
+    "url": "https://naco.mohfw.gov.in/files/29%2C%20voluntary%20blood%20donation.pdf#page=15"
+  },
+  {
+    "id": "auto",
+    "title": "Autologous donation",
+    "answer": "An autologous donation means a person gives blood for their own potential use during a planned procedure. A medical team manages that decision.",
+    "tags": "autologous own surgery",
+    "page": 16,
+    "source": "NACO · Voluntary blood donation programme, 2007",
+    "url": "https://naco.mohfw.gov.in/files/29%2C%20voluntary%20blood%20donation.pdf#page=16"
+  },
+  {
+    "id": "apheresis",
+    "title": "What is apheresis?",
+    "answer": "Apheresis uses a separator to collect a particular blood component from a donor. This differs from giving whole blood.",
+    "tags": "apheresis separation components separator platelet",
+    "page": 16,
+    "source": "NACO · Voluntary blood donation programme, 2007",
+    "url": "https://naco.mohfw.gov.in/files/29%2C%20voluntary%20blood%20donation.pdf#page=16",
+    "translations": {
+      "hi": [
+        "एफेरेसिस क्या है?",
+        "एफेरेसिस में मशीन की मदद से रक्त का एक खास घटक लिया जाता है।"
+      ],
+      "bn": [
+        "অ্যাফেরেসিস কী?",
+        "অ্যাফেরেসিসে যন্ত্রের সাহায্যে রক্তের একটি নির্দিষ্ট উপাদান সংগ্রহ করা হয়।"
+      ]
+    }
+  },
+  {
+    "id": "camp",
+    "title": "Planning a blood donation camp",
+    "answer": "Start with a blood centre to estimate how many donations are needed. Coordinate the date, venue and expected turnout, then arrange the centre's site review and check current local permissions.",
+    "tags": "camp drive event organize organise college campus planning arrange",
+    "page": 45,
+    "source": "NACO · Voluntary blood donation programme, 2007",
+    "url": "https://naco.mohfw.gov.in/files/29%2C%20voluntary%20blood%20donation.pdf#page=45",
+    "translations": {
+      "hi": [
+        "रक्तदान शिविर कैसे आयोजित करें?",
+        "रक्त केंद्र के साथ तारीख, जगह और संभावित दाताओं की संख्या तय करें। स्थान की जाँच और स्थानीय अनुमति के बारे में पूछें।"
+      ],
+      "bn": [
+        "রক্তদান শিবির কীভাবে আয়োজন করব?",
+        "রক্তকেন্দ্রের সঙ্গে তারিখ, জায়গা ও সম্ভাব্য দাতার সংখ্যা ঠিক করুন। স্থান পরিদর্শন ও স্থানীয় অনুমতির বিষয়ে জেনে নিন।"
+      ]
+    }
+  },
+  {
+    "id": "venue",
+    "title": "Donation camp venue arrangements",
+    "answer": "Plan enough seating and avoid crowding. The collection area needs light, ventilation and privacy. Coordinate refreshments and donor support with the blood centre.",
+    "tags": "venue seating facilities lighting arrangement ventilation crowd",
+    "page": 46,
+    "source": "NACO · Voluntary blood donation programme, 2007",
+    "url": "https://naco.mohfw.gov.in/files/29%2C%20voluntary%20blood%20donation.pdf#page=46",
+    "translations": {
+      "hi": [
+        "शिविर में क्या सुविधाएँ चाहिए?",
+        "बैठने की जगह, रोशनी, हवा और गोपनीयता का ध्यान रखें। रक्त केंद्र से जलपान और सहायता की व्यवस्था पर बात करें।"
+      ],
+      "bn": [
+        "শিবিরে কী কী সুবিধা দরকার?",
+        "বসার জায়গা, আলো, বাতাস ও গোপনীয়তার ব্যবস্থা রাখুন। জলখাবার ও সহায়তা নিয়ে রক্তকেন্দ্রের সঙ্গে আলোচনা করুন।"
+      ]
+    }
+  },
+  {
+    "id": "followup",
+    "title": "Follow-up after a donation camp",
+    "answer": "The operational guide recommends thanking donors and hosts, distributing blood-group cards and keeping in touch for future voluntary events.",
+    "tags": "follow-up thank appreciation organisers host",
+    "page": 46,
+    "source": "NACO · Voluntary blood donation programme, 2007",
+    "url": "https://naco.mohfw.gov.in/files/29%2C%20voluntary%20blood%20donation.pdf#page=46"
+  },
+  {
+    "id": "reservation",
+    "title": "How do reservations work?",
+    "answer": "A demo reservation moves units out of available stock. Cancelling returns them. Closing consumes them.",
+    "tags": "reservation reservations reserve cancel cancellation stock held",
+    "page": null,
+    "source": "Drop of Home · Simulator handbook",
+    "url": "/handbook.html#reservation"
+  },
+  {
+    "id": "expiryhold",
+    "title": "When does a request expire?",
+    "answer": "New pending requests and reservations have a 30-minute deadline. Accepted requests stay open until someone closes or cancels them.",
+    "tags": "expires expire deadline timeout minutes hold",
+    "page": null,
+    "source": "Drop of Home · Simulator handbook",
+    "url": "/handbook.html#expiryhold"
+  },
+  {
+    "id": "privacy",
+    "title": "How does location work?",
+    "answer": "Your browser finds the nearest demo neighbourhood. The search sends the chosen area ID. Street tiles are fetched externally if enabled.",
+    "tags": "gps location coordinates privacy neighbourhood",
+    "page": null,
+    "source": "Drop of Home · Simulator handbook",
+    "url": "/handbook.html#privacy"
+  },
+  {
+    "id": "matching",
+    "title": "How are donors matched?",
+    "answer": "The simulator checks availability, blood group and radius before ranking candidates. Every matching account can reply, regardless of score.",
+    "tags": "rank matching matched score radius donors algorithm",
+    "page": null,
+    "source": "Drop of Home · Simulator handbook",
+    "url": "/handbook.html#matching",
+    "translations": {
+      "hi": [
+        "दाता कैसे चुने जाते हैं?",
+        "इस डेमो में उपलब्धता, रक्त समूह और दूरी देखी जाती है। सभी मेल खाने वाले दाता जवाब दे सकते हैं।"
+      ],
+      "bn": [
+        "কীভাবে দাতা বাছাই করা হয়?",
+        "এই ডেমোতে দাতার প্রাপ্যতা, রক্তের গ্রুপ ও দূরত্ব দেখা হয়। মিল থাকা সব দাতা উত্তর দিতে পারেন।"
+      ]
+    }
+  },
+  {
+    "id": "explain",
+    "title": "How do I interpret a donor score?",
+    "answer": "Model lab shows distance, reply history and profile age contributions in log-odds. The example score predicts a simulated reply and cannot determine eligibility.",
+    "tags": "explanation shap explain contributions model prediction",
+    "page": null,
+    "source": "Drop of Home · Simulator handbook",
+    "url": "/handbook.html#explain"
+  },
+  {
+    "id": "forecast",
+    "title": "What does the inventory forecast show?",
+    "answer": "The planner estimates seven days of demand using simulated history. Try the expiry scenario to compare risks without changing inventory.",
+    "tags": "forecast forecasting demand planner inventory",
+    "page": null,
+    "source": "Drop of Home · Simulator handbook",
+    "url": "/handbook.html#forecast"
+  },
+  {
+    "id": "memory",
+    "title": "How do I delete chat history?",
+    "answer": "Choose Clear chat in Ask AI. The local server keeps up to six sourced exchanges for 30 minutes after a sourced reply. The public demo keeps its chat in memory only.",
+    "tags": "clear memory chat delete history",
+    "page": null,
+    "source": "Drop of Home · Simulator handbook",
+    "url": "/handbook.html#memory"
+  },
+  {
+    "id": "simulation",
+    "title": "Are these blood banks real?",
+    "answer": "All centres, requests and inventory are simulated. The app cannot contact real donors or arrange a transfusion.",
+    "tags": "simulation simulated real fake demo centres",
+    "page": null,
+    "source": "Drop of Home · Simulator handbook",
+    "url": "/handbook.html#simulation",
+    "translations": {
+      "hi": [
+        "क्या ये ब्लड बैंक असली हैं?",
+        "यह सिर्फ अभ्यास के लिए है। सभी केंद्र और भंडार काल्पनिक हैं।"
+      ],
+      "bn": [
+        "ব্লাড ব্যাঙ্কগুলি কি আসল?",
+        "এটি শুধুই অনুশীলনের জন্য। সব কেন্দ্র ও মজুত কাল্পনিক।"
+      ]
+    }
+  }
+]

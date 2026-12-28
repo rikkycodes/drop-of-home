@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Drop of Home • Kolkata</title>
+    <link rel="stylesheet" href="/leaflet/leaflet.css" />
+    <script src="/leaflet/leaflet.js"></script>
+    <link rel="stylesheet" href="/style.css?v=flagship" />
+    <script type="module" src="/app.js?v=flagship"></script>
+  </head>
+  <body>
+    <a href="#main" class="skip">Skip to content</a>
+    <header>
+      <div class="wrap row">
+        <a class="logo" href="#find"
+          ><svg width="34" height="42" viewBox="0 0 34 42">
+            <path
+              fill="#dc2140"
+              d="M17 0C13 10 0 18 0 25a17 17 0 0 0 34 0C34 18 21 10 17 0"
+            />
+            <path
+              fill="white"
+              d="M17 33L9 25C5 19 13 15 17 20C21 15 29 19 25 25Z"
+            /></svg
+          >Drop of Home</a
+        >
+        <nav></nav>
+        <div class="actions">
+          <button id="theme" aria-label="Dark mode" title="Toggle dark mode">☾</button>
+          <button data-act="account" class="text" id="join">Sign in</button
+          ><button data-act="volunteer" id="volunteer" class="red">
+            Become a donor
+          </button>
+        </div>
+      </div>
+    </header>
+    <main class="wrap" id="main" tabindex="-1">Loading Kolkata workspace…</main>
+    <footer class="wrap row">
+      <span id="sync">Connecting…</span>
+      <span
+        >Simulation only · For real needs, contact a hospital or blood bank
+        directly.</span
+      ><a href="#insights">Model lab</a
+      ><button data-act="refresh">Refresh data</button>
+    </footer>
+    <dialog aria-labelledby="modal-title">
+      <section id="modal"></section>
+    </dialog>
+    <div id="notice" role="status"></div>
+  </body>
+</html>

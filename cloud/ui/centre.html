@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Centre review · Drop of Home</title><link rel="stylesheet" href="/style.css?v=secure13"><link rel="stylesheet" href="/launch.css"><script type="module" src="/centre.js"></script></head>
+<body><main id="main"><div class="enrol"><section class="enDone">
+<a href="/">← Drop of Home</a>
+<h1>Centre review</h1>
+<p>For authorised staff with a current centre assignment. Practice accounts cannot confirm visits. Check the hospital record independently before making changes.</p>
+<form class="stack" id="login" method="post">
+<label>Staff email<input autocomplete="username" type="email" required></label>
+<label>Password<input type="password" autocomplete="current-password" required></label>
+<button class="red">Sign in</button></form>
+<form id="mfa" hidden method="post">
+<p>Enter the six digits from your authenticator. If this is your first visit, add the setup key in a private authenticator app. Never send this key to anyone.</p>
+<output id="setup" style="overflow-wrap:anywhere"></output>
+<label>Authenticator code<input pattern="[0-9]{6}" maxlength="6" required autocomplete="one-time-code" inputmode="numeric"></label>
+<button class="red">Verify staff access</button></form>
+<section id="desk" hidden>
+<button id="exit">Sign out</button>
+<form id="lookup" class="stack"><label>Donor review reference<input maxlength="36" minlength="36" required autocomplete="off"></label><button>Check reference</button></form>
+<div id="record"></div>
+</section><p id="feedback" role="status"></p>
+</section></div></main></body></html>
