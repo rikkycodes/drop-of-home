@@ -44,7 +44,7 @@ if grep -qx 'IMPORT_V6=1' .env; then
   fi
 fi
 docker compose up --build -d --wait
-echo "Drop of Home Flagship  http://localhost:3007"
+echo "Drop of Hope Flagship  http://localhost:3007"
 echo "API docs          http://localhost:8007/docs"
 echo "Use fictional details. Keep .env and .v6-snapshot.dump private."
 if [ "${DOH_LITE:-0}" != "1" ]; then

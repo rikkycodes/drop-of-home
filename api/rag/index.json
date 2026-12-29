@@ -243,7 +243,7 @@
     "answer": "A demo reservation moves units out of available stock. Cancelling returns them. Closing consumes them.",
     "tags": "reservation reservations reserve cancel cancellation stock held",
     "page": null,
-    "source": "Drop of Home · Simulator handbook",
+    "source": "Drop of Hope · Simulator handbook",
     "url": "/handbook.html#reservation"
   },
   {
@@ -252,7 +252,7 @@
     "answer": "New pending requests and reservations have a 30-minute deadline. Accepted requests stay open until someone closes or cancels them.",
     "tags": "expires expire deadline timeout minutes hold",
     "page": null,
-    "source": "Drop of Home · Simulator handbook",
+    "source": "Drop of Hope · Simulator handbook",
     "url": "/handbook.html#expiryhold"
   },
   {
@@ -261,7 +261,7 @@
     "answer": "Your browser finds the nearest demo neighbourhood. The search sends the chosen area ID. Street tiles are fetched externally if enabled.",
     "tags": "gps location coordinates privacy neighbourhood",
     "page": null,
-    "source": "Drop of Home · Simulator handbook",
+    "source": "Drop of Hope · Simulator handbook",
     "url": "/handbook.html#privacy"
   },
   {
@@ -270,7 +270,7 @@
     "answer": "The simulator checks availability, blood group and radius before ranking candidates. Every matching account can reply, regardless of score.",
     "tags": "rank matching matched score radius donors algorithm",
     "page": null,
-    "source": "Drop of Home · Simulator handbook",
+    "source": "Drop of Hope · Simulator handbook",
     "url": "/handbook.html#matching",
     "translations": {
       "hi": [
@@ -289,7 +289,7 @@
     "answer": "Model lab shows distance, reply history and profile age contributions in log-odds. The example score predicts a simulated reply and cannot determine eligibility.",
     "tags": "explanation shap explain contributions model prediction",
     "page": null,
-    "source": "Drop of Home · Simulator handbook",
+    "source": "Drop of Hope · Simulator handbook",
     "url": "/handbook.html#explain"
   },
   {
@@ -298,7 +298,7 @@
     "answer": "The planner estimates seven days of demand using simulated history. Try the expiry scenario to compare risks without changing inventory.",
     "tags": "forecast forecasting demand planner inventory",
     "page": null,
-    "source": "Drop of Home · Simulator handbook",
+    "source": "Drop of Hope · Simulator handbook",
     "url": "/handbook.html#forecast"
   },
   {
@@ -307,7 +307,7 @@
     "answer": "Choose Clear chat in Ask AI. The local server keeps up to six sourced exchanges for 30 minutes after a sourced reply. The public demo keeps its chat in memory only.",
     "tags": "clear memory chat delete history",
     "page": null,
-    "source": "Drop of Home · Simulator handbook",
+    "source": "Drop of Hope · Simulator handbook",
     "url": "/handbook.html#memory"
   },
   {
@@ -316,7 +316,7 @@
     "answer": "All centres, requests and inventory are simulated. The app cannot contact real donors or arrange a transfusion.",
     "tags": "simulation simulated real fake demo centres",
     "page": null,
-    "source": "Drop of Home · Simulator handbook",
+    "source": "Drop of Hope · Simulator handbook",
     "url": "/handbook.html#simulation",
     "translations": {
       "hi": [

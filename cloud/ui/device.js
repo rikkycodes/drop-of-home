@@ -1,5 +1,5 @@
 import {url,key} from "./public-key.js";
-const hosted=location.hostname==="drop-of-home.netlify.app";
+const hosted=["drop-of-hope-india.netlify.app","drop-of-home.netlify.app"].includes(location.hostname);
 const valid=x=>/^[a-f0-9]{64}$/.test(x||"");
 let ready;
 async function gateway(route,data={},prior){

@@ -1,5 +1,5 @@
 // Browser-facing same-origin route. Never use a service key for these requests.
-const origin="https://drop-of-home.netlify.app";
+const origin="https://drop-of-hope-india.netlify.app";
 const api=Deno.env.get("SUPABASE_URL")!;
 const anon=Deno.env.get("SUPABASE_ANON_KEY")!;
 const cookie="__Host-doh";
@@ -7,7 +7,7 @@ const valid=(v:unknown)=>typeof v==="string"&&/^[0-9a-f]{64}$/.test(v);
 Deno.serve(async req=>{
  const headers=new Headers({"Cache-Control":"private, no-store","Content-Type":"application/json","Vary":"Cookie, Origin"});
  const reply=(obj:unknown,status=200)=>new Response(JSON.stringify(obj),{headers,status});
- if(req.method!=="POST"||req.headers.get("origin")!==origin||req.headers.get("x-doh")!=="1")return reply({},403);
+ if(req.method!=="POST"||![origin,"https://drop-of-home.netlify.app"].includes(req.headers.get("origin")||"")||req.headers.get("x-doh")!=="1")return reply({},403);
  try{
  const text=await req.text();
  if(text.length>3500)return reply({},413);

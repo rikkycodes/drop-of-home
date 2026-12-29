@@ -1,6 +1,6 @@
 apiVersion: 1
 providers:
-  - name: Drop of Home
+  - name: Drop of Hope
     type: file
     options:
       path: /boards

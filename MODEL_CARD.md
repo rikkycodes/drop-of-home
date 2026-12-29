@@ -1,4 +1,4 @@
-# Model card · Drop of Home Flagship
+# Model card · Drop of Hope Flagship
 
 All model outputs are educational. No clinical eligibility assessment, real availability, donation advice or guarantee of response is provided.
 

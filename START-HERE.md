@@ -1,4 +1,4 @@
-# Try Drop of Home on your Mac
+# Try Drop of Hope on your Mac
 See [Engineering handoff](docs/ENGINEERING.md) for measured results and [Security](SECURITY.md) for the hosted cookie and reviewer changes.
 
 See [Matching and donor dashboard](MATCHING.md) for the new opt-in workflow, profile recovery and confirmed units. This supersedes older descriptions of link-only matching.

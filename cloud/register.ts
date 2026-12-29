@@ -3,7 +3,7 @@ const base=Deno.env.get('SUPABASE_URL')!;
 const service=Deno.env.get('SUPABASE_SERVICE_ROLE_KEY')!;
 const admin={apikey:service, Authorization:'Bearer '+service,'Content-Type':'application/json'};
 Deno.serve(async req=>{
- const headers={'Access-Control-Allow-Origin':'https://drop-of-home.netlify.app','Access-Control-Allow-Headers':'authorization, apikey, content-type, x-client-info','Access-Control-Allow-Methods':'POST, OPTIONS','Content-Type':'application/json','Cache-Control':'no-store'};
+ const headers={'Vary':'Origin','Access-Control-Allow-Origin':req.headers.get('origin')==='https://drop-of-home.netlify.app'?'https://drop-of-home.netlify.app':'https://drop-of-hope-india.netlify.app','Access-Control-Allow-Headers':'authorization, apikey, content-type, x-client-info','Access-Control-Allow-Methods':'POST, OPTIONS','Content-Type':'application/json','Cache-Control':'no-store'};
  const send=(status:number,message:string)=>new Response(JSON.stringify({message}),{status,headers});
  if(req.method==='OPTIONS')return new Response('ok',{headers});
  if(req.method!=='POST')return send(405,'POST only');

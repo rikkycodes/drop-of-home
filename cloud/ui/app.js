@@ -647,7 +647,7 @@ async function render(scroll = false, live = false) {
       navigator.serviceWorker
         ?.getRegistration()
         .then((reg) =>
-          reg?.showNotification("Drop of Home", {
+          reg?.showNotification("Drop of Hope", {
             body: "New demo activity. Open your dashboard.",
             tag: "activity",
           }),

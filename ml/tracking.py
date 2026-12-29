@@ -15,7 +15,7 @@ def flatten(obj, key=""):
 def track():
     uri = "sqlite:////runs/tracker.db"
     mlflow.set_tracking_uri(uri)
-    name = "Drop of Home"
+    name = "Drop of Hope"
     if not mlflow.get_experiment_by_name(name):
         mlflow.create_experiment(name, artifact_location="file:///runs/artifacts")
     ex = mlflow.set_experiment(name)

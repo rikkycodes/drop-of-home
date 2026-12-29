@@ -1,6 +1,6 @@
 # Portfolio walkthrough
 
-[Try the live simulator](https://drop-of-home.netlify.app/) · [Read the model card](MODEL_CARD.md)
+[Try the live simulator](https://drop-of-hope-india.netlify.app/) · [Read the model card](MODEL_CARD.md)
 
 ## A two-minute demo
 

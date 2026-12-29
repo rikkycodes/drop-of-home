@@ -77,7 +77,7 @@ async def lifespan(app):
         pool = None
 
 
-app = FastAPI(title="Drop of Home", version="7.0", lifespan=lifespan)
+app = FastAPI(title="Drop of Hope", version="7.0", lifespan=lifespan)
 
 
 @app.middleware("http")

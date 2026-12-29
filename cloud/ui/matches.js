@@ -74,8 +74,8 @@ export function watch(profile){
  const seen=JSON.parse(localStorage.alertedOffers||"[]");
  if(ids.some(id=>!seen.includes(id))){
  const registration=await navigator.serviceWorker.getRegistration();
- if(registration?.active)await registration.showNotification("Drop of Home",{body:"New request in your donor dashboard",tag:"donorInbox",data:{donor:true}});
- else new Notification("Drop of Home",{body:"New request in your donor dashboard"});
+ if(registration?.active)await registration.showNotification("Drop of Hope",{body:"New request in your donor dashboard",tag:"donorInbox",data:{donor:true}});
+ else new Notification("Drop of Hope",{body:"New request in your donor dashboard"});
  }
  localStorage.alertedOffers=JSON.stringify(ids);
  }catch{const n=document.querySelector("#inboxNote");if(n)n.textContent="Unable to refresh. Check your connection."}
@@ -135,7 +135,7 @@ export function dashboard(wrap,d,profile){
  download.hidden=false;
  download.onclick=()=>{
  const link=document.createElement("a");
- link.href=URL.createObjectURL(new Blob([secret],{type:"text/plain"}));link.download="Drop-of-Home-private-recovery.txt";link.click();
+ link.href=URL.createObjectURL(new Blob([secret],{type:"text/plain"}));link.download="Drop-of-Hope-private-recovery.txt";link.click();
  setTimeout(()=>URL.revokeObjectURL(link.href),3000);
  };
  }

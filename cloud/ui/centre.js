@@ -24,7 +24,7 @@ handle(q("#login"),async()=>{
  const existing=data.user.factors?.find(f=>f.factor_type==="totp"&&f.status==="verified");
  if(existing)factor=existing.id;
  else{
- const fresh=await call("/auth/v1/factors",{factor_type:"totp",issuer:"Drop of Home",friendly_name:"Staff "+Date.now()});
+ const fresh=await call("/auth/v1/factors",{factor_type:"totp",issuer:"Drop of Hope",friendly_name:"Staff "+Date.now()});
  factor=fresh.id;q("#setup").textContent=fresh.totp.secret;
  }
  q("#login").hidden=true;q("#mfa").hidden=false;

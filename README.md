@@ -1,12 +1,12 @@
-# Drop of Home
+# Drop of Hope
 
-[Live pilot](https://drop-of-home.netlify.app/) · [Practice without an account](https://drop-of-home.netlify.app/sandbox.html) · [Architecture and benchmarks](docs/ENGINEERING.md) · [Database diagram](docs/SCHEMA.md) · [Security](SECURITY.md)
+[Live pilot](https://drop-of-hope-india.netlify.app/) · [Practice without an account](https://drop-of-hope-india.netlify.app/sandbox.html) · [Architecture and benchmarks](docs/ENGINEERING.md) · [Database diagram](docs/SCHEMA.md) · [Security](SECURITY.md)
 
 A family looking for blood can divide calls to centres, share a time-limited request and track offers. Donors choose their area, travel radius and availability. A centre reviewer can record confirmed supply separately from offers.
 
 **Pilot only.** Use fictional details. For real needs, contact a hospital or blood centre directly. The website cannot guarantee availability.
 
-![Drop of Home homepage with request and donor registration options](docs/desktop.webp)
+![Drop of Hope homepage with request and donor registration options](docs/desktop.webp)
 
 <details>
 <summary>Mobile preview</summary>
@@ -38,11 +38,11 @@ The download includes a built connected directory. For a Git clone, build it fir
 | Guide | Keyword search and translated FAQs | Hybrid retrieval, reranking and optional Ollama |
 | Operations | Private notifications and shared stock updates | Admin charts, logs, session controls and monitoring |
 
-The online app uses a separate Supabase project. [Cloud setup and limits](cloud/README.md) · [Practice without an account](https://drop-of-home.netlify.app/sandbox.html)
+The online app uses a separate Supabase project. [Cloud setup and limits](cloud/README.md) · [Practice without an account](https://drop-of-hope-india.netlify.app/sandbox.html)
 
 ## Run on your Mac
 
-Use Docker Desktop with Compose v2+ and Python 3. Extract the ZIP, open the new drop-of-home-flagship folder in VS Code and run the following from that folder.
+Use Docker Desktop with Compose v2+ and Python 3. Extract the ZIP, open the new drop-of-hope-flagship folder in VS Code and run the following from that folder.
 
 ```bash
 bash start.sh

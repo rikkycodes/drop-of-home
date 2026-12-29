@@ -65,7 +65,7 @@ def enrich():
                 answer=a,
                 tags=tags,
                 page=None,
-                source="Drop of Home · Simulator handbook",
+                source="Drop of Hope · Simulator handbook",
                 url="/handbook.html#" + k,
             )
         )

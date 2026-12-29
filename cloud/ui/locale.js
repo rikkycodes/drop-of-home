@@ -457,7 +457,7 @@ Requests|अनुरोध|অনুরোধ
 Accept request|अनुरोध स्वीकारें|গ্রহণ করুন
 Ignore|छोड़ें|এড়িয়ে যান
 Share on WhatsApp ↗|WhatsApp पर साझा करें ↗|WhatsApp-এ শেয়ার করুন ↗
-Drop of Home simulation only. No real blood request. Matching demo donors can sign in to accept or ignore.|केवल डेमो। वास्तविक रक्त अनुरोध नहीं है। मिलते हुए डेमो दाता लॉग इन करके स्वीकार कर सकते हैं या छोड़ सकते हैं।|শুধু ডেমো। আসল রক্তের অনুরোধ নয়। উপযুক্ত ডেমো দাতা লগইন করে গ্রহণ বা এড়িয়ে যেতে পারেন।
+Drop of Hope simulation only. No real blood request. Matching demo donors can sign in to accept or ignore.|केवल डेमो। वास्तविक रक्त अनुरोध नहीं है। मिलते हुए डेमो दाता लॉग इन करके स्वीकार कर सकते हैं या छोड़ सकते हैं।|শুধু ডেমো। আসল রক্তের অনুরোধ নয়। উপযুক্ত ডেমো দাতা লগইন করে গ্রহণ বা এড়িয়ে যেতে পারেন।
 All|सभी|সব
 Open|खुले|খোলা
 History|इतिहास|ইতিহাস

@@ -34,7 +34,7 @@ function paint(b){
  <progress value="${progress}" max="${b.rows.length}"></progress>
  <p>${t(b.sample?'Fictional centres. No phone calls are placed.':'Track calls only. This list never confirms blood availability.')}</p>
  <div class="board"><b>${t('Invite a helper')}</b><p>${t('Anyone with the link can update the list. Share privately.')}</p>
- <div class="flow">${ctl('copy','Copy link','','red')}<a target="_blank" rel="noreferrer" href="https://wa.me/?text=${encodeURIComponent((b.sample?'Practice only. ':'')+'Help me coordinate these calls on Drop of Home. No stock is confirmed. '+link)}">WhatsApp ↗</a>${ctl('qr','QR')}${ctl('read','Refresh')}</div><div id="joinQR"></div></div>
+ <div class="flow">${ctl('copy','Copy link','','red')}<a target="_blank" rel="noreferrer" href="https://wa.me/?text=${encodeURIComponent((b.sample?'Practice only. ':'')+'Help me coordinate these calls on Drop of Hope. No stock is confirmed. '+link)}">WhatsApp ↗</a>${ctl('qr','QR')}${ctl('read','Refresh')}</div><div id="joinQR"></div></div>
  <small id="fresh" role="status"></small>
  ${b.rows.map(r=>{
  const [,,name,num,kind]=b.sample?['','',sample[r.id-900],null,'Demo']:contacts[r.id];

@@ -6,7 +6,7 @@ function read(){
 export function calendar(date,summary="Review arrangements with your centre"){
  if(!/^\d{4}-\d\d-\d\d$/.test(date))return;
  const stamp=new Date().toISOString().replace(/[-:]/g,"").slice(0,15)+"Z";
- const lines=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//Drop of Home//Care//EN","BEGIN:VEVENT","UID:"+crypto.randomUUID()+"@drop-of-home.netlify.app","DTSTAMP:"+stamp,"DTSTART;VALUE=DATE:"+date.replaceAll("-",""),"SUMMARY:"+summary,"END:VEVENT","END:VCALENDAR",""];
+ const lines=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//Drop of Hope//Care//EN","BEGIN:VEVENT","UID:"+crypto.randomUUID()+"@drop-of-hope-india.netlify.app","DTSTAMP:"+stamp,"DTSTART;VALUE=DATE:"+date.replaceAll("-",""),"SUMMARY:"+summary,"END:VEVENT","END:VCALENDAR",""];
  const a=document.createElement("a");
  a.href=URL.createObjectURL(new Blob([lines.join("\r\n")],{type:"text/calendar"}));a.download="reminder.ics";a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000);
 }

@@ -1,7 +1,7 @@
-const cacheName = "drop-practice-13";
+const cacheName = "drop-practice-14";
 const assets = [
   "/sandbox.html",
-  "/app.js?v=secure13",
+  "/app.js?v=hope14",
   "/network.js","/urgent.js","/enrol.js","/device.js","/alerts.js","/planner.js","/matches.js","/home.js",
   "/relay.js","/public-key.js","/launch.css",
   "/regions.js",
@@ -12,7 +12,7 @@ const assets = [
   "/guide.js", "/references.html",
   "/community.js",
   "/community.css",
-  "/style.css?v=secure13",
+  "/style.css?v=hope14",
   "/demo.js",
   "/demo.json",
   "/leaflet/leaflet.js",
@@ -56,6 +56,6 @@ self.addEventListener("notificationclick", (e) => {
   e.notification.close();
   e.waitUntil(clients.openWindow(e.notification.data?.donor ? "/#register" : "/#requests"));
 });
-self.addEventListener("push",e=>e.waitUntil(self.registration.showNotification("Drop of Home",{
+self.addEventListener("push",e=>e.waitUntil(self.registration.showNotification("Drop of Hope",{
  body:"Check your donor inbox for an update.",tag:"donorInbox",icon:"/mark192.png",data:{donor:true}
 })));

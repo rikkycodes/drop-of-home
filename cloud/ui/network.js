@@ -226,7 +226,7 @@ function remind(i){
  const row=contacts[i], d=new Date(Date.now()+86400000);
  const day=[d.getFullYear(),String(d.getMonth()+1).padStart(2,"0"),String(d.getDate()).padStart(2,"0")].join("");
  const stamp=new Date().toISOString().replace(/[-:]/g,"").split(".")[0]+"Z";
- const lines=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//Drop of Home//Call//EN","BEGIN:VEVENT","UID:call-"+day+"-"+i+"@drop-of-home.netlify.app","DTSTAMP:"+stamp,"DTSTART;VALUE=DATE:"+day,"SUMMARY:Call "+row[3],"DESCRIPTION:"+row[2].replaceAll(",",String.fromCharCode(92)+","),"END:VEVENT","END:VCALENDAR",""];
+ const lines=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//Drop of Hope//Call//EN","BEGIN:VEVENT","UID:call-"+day+"-"+i+"@drop-of-hope-india.netlify.app","DTSTAMP:"+stamp,"DTSTART;VALUE=DATE:"+day,"SUMMARY:Call "+row[3],"DESCRIPTION:"+row[2].replaceAll(",",String.fromCharCode(92)+","),"END:VEVENT","END:VCALENDAR",""];
  const a=document.createElement("a");
  a.href=URL.createObjectURL(new Blob([lines.join("\r\n")],{type:"text/calendar"}));
  a.download="centre-call.ics";a.click();setTimeout(()=>URL.revokeObjectURL(a.href),3000);
@@ -281,7 +281,7 @@ function explain() {
     `<p>Donor groups in this example</p><div class="row line"><b>Red cells</b><strong>${["O", "A, O", "B, O", "AB, A, B, O"][i]}</strong></div><div class="row line"><b>Plasma</b><strong>${["O, A, B, AB", "A, AB", "B, AB", "AB"][i]}</strong></div>`;
 }
 export function publicInfo() {
-  return `<div class="feature"><h1>About Drop of Home</h1><p>Drop of Home helps families share the work of finding and calling blood centres. Built by Samrik Dutta. No blood is supplied and no hospital is affiliated.</p></div>
+  return `<div class="feature"><h1>About Drop of Hope</h1><p>Drop of Hope helps families share the work of finding and calling blood centres. Built by Samrik Dutta. No blood is supplied and no hospital is affiliated.</p></div>
 <div class="duo"><article><h2>How it works</h2><p>Choose published numbers, create a two-hour list and privately invite a helper. Each person can take a call and flag callbacks. The stock simulator is separate.</p><a class="go" href="#directory">Find a real centre →</a></article>
 <article><h2>Contact & feedback</h2><p>Report broken links and accessibility issues through the creator’s portfolio. Leave out medical or contact details. No emergency support is provided.</p><a class="go" href="https://samrikdutta.netlify.app/" target="_blank" rel="noopener">Creator portfolio ↗</a></article></div>
 <section class="panel help"><h2>Frequently asked questions</h2>
@@ -390,7 +390,7 @@ function printItem(certificate) {
   const count = ui.state().requests.filter((r) => r.status === "Closed").length;
   ui.modal(
     certificate ? "Participation certificate" : "Demo donor card",
-    `<div class="ticket"><strong>DROP OF HOME · SIMULATION</strong><h2>${certificate ? "Participation in the blood supply simulator" : "Demo donor"}</h2><p>${count} completed demo requests in recent history</p><div id="code"></div><small>No medical or identity validity. QR opens the public simulator only.</small></div>${button("print", "Print or save PDF", "red")}`,
+    `<div class="ticket"><strong>DROP OF HOPE · SIMULATION</strong><h2>${certificate ? "Participation in the blood supply simulator" : "Demo donor"}</h2><p>${count} completed demo requests in recent history</p><div id="code"></div><small>No medical or identity validity. QR opens the public simulator only.</small></div>${button("print", "Print or save PDF", "red")}`,
   );
   import("./qr.js").then(({ default: qr }) => {
     const code = qr(0, "M");
@@ -434,7 +434,7 @@ export function initNetwork(optsUI) {
       const url=$("#helpUrl").value;
       if(!url)return;
       if(act==="copyHelp")return copyText(url,$("#shareNote"));
-      try{await navigator.share({title:"Drop of Home",url});}catch(err){if(err.name!=="AbortError")$("#helpUrl").hidden=false;}
+      try{await navigator.share({title:"Drop of Hope",url});}catch(err){if(err.name!=="AbortError")$("#helpUrl").hidden=false;}
       return;
     }
     if(act==="replyHelp"){
@@ -583,16 +583,16 @@ export function initNetwork(optsUI) {
               [
                 "BEGIN:VCALENDAR",
                 "VERSION:2.0",
-                "PRODID:-//Drop of Home//Demo//EN",
+                "PRODID:-//Drop of Hope//Demo//EN",
                 "BEGIN:VEVENT",
-                "UID:" + crypto.randomUUID() + "@drop-of-home.netlify.app",
+                "UID:" + crypto.randomUUID() + "@drop-of-hope-india.netlify.app",
                 "DTSTAMP:" +
                   new Date().toISOString().replace(/[-:]/g, "").split(".")[0] +
                   "Z",
                 "DTSTART:" + fields.day.replaceAll("-", "") + "T040000Z",
                 "DURATION:PT10M",
                 "RRULE:FREQ=" + fields.freq + ";COUNT=12",
-                "SUMMARY:Review Drop of Home demo requests",
+                "SUMMARY:Review Drop of Hope demo requests",
                 "END:VEVENT",
                 "END:VCALENDAR",
                 "",

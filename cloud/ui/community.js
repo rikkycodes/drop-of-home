@@ -104,7 +104,7 @@ export function share(id) {
   const url = location.origin + "/?match=" + id + "#requests";
   const msg =
     t(
-      "Drop of Home simulation only. No real blood request. Matching demo donors can sign in to accept or ignore.",
+      "Drop of Hope simulation only. No real blood request. Matching demo donors can sign in to accept or ignore.",
     ) +
     " " +
     url;
@@ -219,9 +219,9 @@ export function setup(opts) {
         [
           "BEGIN:VCALENDAR",
           "VERSION:2.0",
-          "PRODID:-//Drop of Home//Demo//EN",
+          "PRODID:-//Drop of Hope//Demo//EN",
           "BEGIN:VEVENT",
-          "UID:" + id + "@drop-of-home.netlify.app",
+          "UID:" + id + "@drop-of-hope-india.netlify.app",
           "DTSTAMP:" +
             new Date().toISOString().replace(/[-:]/g, "").split(".")[0] +
             "Z",
