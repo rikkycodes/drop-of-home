@@ -131,3 +131,17 @@ The included browser demo is already deployed. For a first GitHub push from an e
 To build the standalone practice demo from source on Linux use Python 3.12 with requirements.txt and run `python scripts/public.py`. It regenerates dist. On macOS with Docker running, use `bash scripts/build-demo.sh`. Serve with `python3 -m http.server 17700 --directory dist`. Open http://localhost:17700. Use cloud/build.py after this step for the connected deployment. Deploy only connected/ to the primary site. For a browser test install Playwright and Chromium and run `python tests/public.py` while that server runs.
 
 GitHub Actions starts a clean stack, runs the tests, evaluates retrieval and builds the connected artifact. Deployment is disabled by default. To enable publishing after tests pass on main, set repository variable PUBLISH_DEMO to yes and configure production environment secrets NETLIFY_SITE_ID and NETLIFY_AUTH_TOKEN. Use a dedicated token and review hosting and CI quotas before enabling. No credentials ship with this release.
+
+
+## Follow a request
+
+```mermaid
+flowchart TD
+  A[Family creates a temporary request] --> B[Supabase and PostgreSQL]
+  B --> C[Eligible opt-in matches]
+  C --> D[Donor offers]
+  B --> E[Centre review]
+  E --> F[Confirmed supply]
+```
+
+A donor offer and a centre confirmation answer different questions. In the [practice demo](https://drop-of-hope-india.netlify.app/sandbox.html), follow a fictional request and look for those two states. For the matching rules, start with the [schema](docs/SCHEMA.md). For the separate local simulator and its test results, see [engineering notes](docs/ENGINEERING.md).
